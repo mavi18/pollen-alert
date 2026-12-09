@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-08-19T17:50:46Z",
-    "date": "19.08.2026",
-    "allergens": {
-      "Ambrózia": {
-        "level": 1,
-        "value": "3",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Palina": {
-        "level": 2,
-        "value": "7",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Astrovité": {
-        "level": 1,
-        "value": "2",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Mrlíkovité": {
-        "level": 1,
-        "value": "2",
-        "trend": "➡️ Ustálená"
-      },
-      "Chmeľ": {
-        "level": 1,
-        "value": "5",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Skorocel": {
-        "level": 1,
-        "value": "1",
-        "trend": "➡️ Ustálená"
-      },
-      "Lipnicovité-trávy": {
-        "level": 1,
-        "value": "1",
-        "trend": "↘️ Ustálená/Klesá"
-      },
-      "Tisovité-cyprusovité": {
-        "level": 1,
-        "value": "2",
-        "trend": "➡️ Ustálená"
-      },
-      "Pŕhľavovité": {
-        "level": 2,
-        "value": "14",
-        "trend": "↘️ Ustálená/Klesá"
-      },
-      "Alternária": {
-        "level": 2,
-        "value": "7",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Čerňovka": {
-        "level": 3,
-        "value": "50",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Nadguľka": {
-        "level": 1,
-        "value": "1",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Tyčinkovec": {
-        "level": 2,
-        "value": "8",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Mrkvovité": {
-        "level": 1,
-        "value": "2",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Štiav": {
-        "level": 1,
-        "value": "1",
-        "trend": "➡️ Ustálená"
-      },
-      "Červospórovec": {
-        "level": 1,
-        "value": "4",
-        "trend": "↗️ Ustálená/Stúpa"
-      },
-      "Polythrincium": {
-        "level": 1,
-        "value": "1",
-        "trend": "↗️ Ustálená/Stúpa"
-      }
-    }
-  },
-  {
     "timestamp": "2026-08-26T19:23:28Z",
     "date": "26.08.2026",
     "allergens": {
@@ -822,6 +731,27 @@
       "Tyčinkovec": {
         "level": 1,
         "value": "1",
+        "trend": "➡️ Ustálená"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-09T02:51:18Z",
+    "date": "09.12.2026",
+    "allergens": {
+      "Alternária": {
+        "level": 1,
+        "value": "1",
+        "trend": "➡️ Ustálená"
+      },
+      "Čerňovka": {
+        "level": 1,
+        "value": "4",
+        "trend": "➡️ Ustálená"
+      },
+      "Nadguľka": {
+        "level": 1,
+        "value": "2",
         "trend": "➡️ Ustálená"
       }
     }
