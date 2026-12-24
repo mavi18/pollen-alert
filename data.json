@@ -1,20 +1,11 @@
 {
-  "last_updated": "2026-12-23T19:44:33Z",
+  "last_updated": "2026-12-24T19:43:29Z",
   "city_coords": [
     48.1486,
     17.1077
   ],
   "threshold": 10.0,
   "daily_data": [
-    {
-      "date": "2026-12-23",
-      "allergens": {
-        "birch": 0,
-        "ragweed": 0,
-        "alder": 0,
-        "mugwort": 0
-      }
-    },
     {
       "date": "2026-12-24",
       "allergens": {
@@ -44,6 +35,15 @@
     },
     {
       "date": "2026-12-27",
+      "allergens": {
+        "birch": 0,
+        "ragweed": 0,
+        "alder": 0,
+        "mugwort": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
       "allergens": {
         "birch": 0,
         "ragweed": 0,
